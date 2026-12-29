@@ -1,0 +1,6 @@
+{
+  "name": "مكتبي",
+  "description": "نظام متكامل لإدارة مكتب الدفع والخدمات المالية والموظفين والحضور والانصراف والخزينة والمخزون",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
